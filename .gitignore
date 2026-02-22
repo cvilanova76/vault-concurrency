@@ -1,0 +1,42 @@
+# --- Java / Maven (Spring Boot) ---
+target/
+!.mvn/wrapper/maven-wrapper.jar
+/java-vault/.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# --- Go ---
+/go-vault/go-vault
+/go-vault/main
+go.sum
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+
+# --- IDEs (IntelliJ, VS Code, STS) ---
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated
+.springBeans
+.sts4-cache
+.nb-gradle/
+build/
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+
+# --- Sistema e Temporários ---
+.DS_Store
+Thumbs.db
+HELP.md

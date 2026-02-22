@@ -1,0 +1,13 @@
+{
+    "name": "Vault Concurrency Environment",
+    "image": "mcr.microsoft.com/devcontainers/universal:2",
+    "features": {
+        "ghcr.io/devcontainers/features/java:1": {
+            "version": "21"
+        },
+        "ghcr.io/devcontainers/features/go:1": {
+            "version": "latest"
+        }
+    },
+    "postCreateCommand": "java -version && go version"
+}
