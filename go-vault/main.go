@@ -8,8 +8,10 @@ import (
 	"time"
 )
 
+const terminalErrorMsg = "❌ [Terminal] Erro fatal de hardware"
+
 func main() {
-	slog.Info("☢️ Sistema de Monitoramento da Vault iniciado...")
+	slog.Info("☢️ Sistema de Monitoramento do Vault iniciado...")
 	VaultMonitor()
 }
 
@@ -40,7 +42,7 @@ func VaultMonitor() {
 	for msg := range dataStream {
 		err := processarNoTerminal(msg)
 		if err != nil {
-			slog.Error("❌ [Terminal] Erro fatal de hardware", "erro", err)
+			slog.Error(terminalErrorMsg, "erro", err)
 			return
 		}
 		slog.Info("🖥️ [Terminal Log]", "status", msg)
@@ -54,6 +56,7 @@ func lerSensorPipBoy() (string, error) {
 	if rand.Float32() < 0.2 {
 		return "", errors.New("sensor obstruído por poeira atômica")
 	}
+	slog.Error(terminalErrorMsg, "erro", errors.New("sensor obstruído por poeira atômica"))
 	return fmt.Sprintf("%d RADs", rand.Intn(100)), nil
 }
 
@@ -62,5 +65,6 @@ func processarNoTerminal(msg string) error {
 	if rand.Float32() < 0.05 {
 		return errors.New("curto-circuito no painel principal")
 	}
+	slog.Error(terminalErrorMsg, "erro", errors.New("curto-circuito no painel principal"))
 	return nil
 }

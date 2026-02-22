@@ -10,6 +10,10 @@ Não é necessário instalar nada na sua máquina. Basta seguir estes passos:
 2. Selecione a aba **"Codespaces"** e clique em **"Create codespace on main"**.
 3. Aguarde o ambiente carregar (o Java 21 e o Go já estarão configurados).
 
+Como alternativa, clique aqui: [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=cvilanova76/vault-concurrency)
+
+Ao clicar no link, o GitHub preparará seu "Vault" (ambiente de desenvolvimento). Isso pode levar alguns minutos na primeira vez, então pegue um Nuka-Cola e espere o Pip-Boy carregar!
+
 ---
 
 ## 🧪 Testando o Mundo Java (Spring Boot 3.2+)
